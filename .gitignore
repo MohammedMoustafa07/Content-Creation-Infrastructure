@@ -1,0 +1,27 @@
+# موديلات وملفات كبيرة، مش بترفع على جيت هاب
+models/
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# مخرجات التشغيل
+output/
+temp/
+*.mp4
+*.wav
+*.mp3
+*.srt
+
+# بيئة بايثون
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# أسرار ومفاتيح، ممنوع تترفع
+.env
+*.key
+*token*
+credentials*
